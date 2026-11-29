@@ -8708,3 +8708,4 @@
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-11-28","id":"44-2604988","lat":41.515919,"lng":-81.567716,"loc":"3130,MAYFIELD RD","n":"2604988","off":["TRAFFIC STOP (FREE TEXT)","AUTOS TOWED"],"ok":1,"pdf":"pdfs/44/I2604988.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-11-29","id":"44-2604992","lat":41.497263,"lng":-81.580614,"loc":"2292,COVENTRY RD","n":"2604992","off":["FAILURE TO APPEAR","TRAFFIC STOP (FREE TEXT)"],"ok":1,"pdf":"pdfs/44/I2604992.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-11-29","id":"44-2604994","lat":null,"lng":null,"loc":"LUXOR RD,COVENTRY RD","n":"2604994","off":["TRAFFIC STOP (FREE TEXT)","ARREST THROUGH TELECOMMUNICATIONS"],"ok":1,"pdf":"pdfs/44/I2604994.PDF","t":"Incident"}
+{"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-11-29","id":"44-2604995","lat":41.50736,"lng":-81.586556,"loc":"2625,EUCLID HEIGHTS BLVD","n":"2604995","off":["AUTOS TOWED"],"ok":1,"pdf":"pdfs/44/I2604995.PDF","t":"Incident"}

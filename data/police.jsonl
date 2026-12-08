@@ -8806,6 +8806,7 @@
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-02","id":"44-2605033","lat":41.505444,"lng":-81.561065,"loc":"3265,BERKSHIRE RD","n":"2605033","off":["CRIMINAL DAMAGE / ENDANGERING"],"ok":1,"pdf":"pdfs/44/I2605033.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-02","id":"44-2605034","lat":41.5067075,"lng":-81.564925,"loc":"LEE RD,REDWOOD RD","n":"2605034","off":["TRAFFIC STOP (FREE TEXT)","FAILURE TO APPEAR","ARREST THROUGH TELECOMMUNICATIONS"],"ok":1,"pdf":"pdfs/44/I2605034.PDF","t":"Incident"}
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-03","id":"38-26054126","lat":null,"lng":null,"loc":"25500,MILES RD","n":"26054126","off":["WARRANT SERVED"],"ok":1,"pdf":"pdfs/38/I26054126.PDF","t":"Incident"}
+{"ag":38,"c":"BEACHWOOD","d":"2026-12-03","id":"38-26054131","lat":null,"lng":null,"loc":",32.0","n":"26054131","off":["Traffic crash"],"ok":1,"pdf":"pdfs/38/26054131.PDF","t":"Accident"}
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-03","id":"38-26054169","lat":41.4617165,"lng":-81.5146805,"loc":"COMMERCE PARK,CHAGRIN BLVD","n":"26054169","off":["DRUG PARAPHERNALIA POSSESS","LEFT OF CENTER"],"ok":1,"pdf":"pdfs/38/I26054169.PDF","t":"Incident"}
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-03","id":"38-26054172","lat":41.500012,"lng":-81.514583,"loc":"2154,CEDARVIEW DR","n":"26054172","off":["SUSPICION"],"ok":1,"pdf":"pdfs/38/I26054172.PDF","t":"Incident"}
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-03","id":"38-26054217","lat":41.481048,"lng":-81.500261,"loc":"2860,RICHMOND RD","n":"26054217","off":["SUSPICION"],"ok":1,"pdf":"pdfs/38/I26054217.PDF","t":"Incident"}
@@ -8846,3 +8847,4 @@
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-06","id":"44-2605080","lat":41.505444,"lng":-81.561065,"loc":"3265,BERKSHIRE RD","n":"2605080","off":["CRIMINAL DAMAGE OR ENDANGERING"],"ok":1,"pdf":"pdfs/44/I2605080.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-06","id":"44-2605087","lat":41.514969,"lng":-81.577236,"loc":"1632,EDDINGTON RD","n":"2605087","off":["AUTOS TOWED"],"ok":1,"pdf":"pdfs/44/I2605087.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-06","id":"44-2605093","lat":41.507187,"lng":-81.588693,"loc":"2556,OVERLOOK RD","n":"2605093","off":["THEFT/ GUN, FIREARM OR DANGEROUS ORDINANCE"],"ok":1,"pdf":"pdfs/44/I2605093.PDF","t":"Incident"}
+{"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-08","id":"44-2605111","lat":41.5329985,"lng":-81.545935,"loc":"NOBLE RD,QUILLIAMS RD","n":"2605111","off":["ARREST THROUGH TELECOMMUNICATIONS","TRAFFIC STOP (FREE TEXT)"],"ok":1,"pdf":"pdfs/44/I2605111.PDF","t":"Incident"}

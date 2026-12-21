@@ -1,14 +1,14 @@
 {
  "base": "2026-12-20T09:38:09-05:00",
  "history": {
-  "at": "2026-12-18T10:20:19-05:00",
+  "at": "2026-12-21T13:13:10-05:00",
   "failed": 0,
-  "fetched": 31,
+  "fetched": 23,
   "remaining": 0
  },
  "police": {
-  "added": 0,
-  "at": "2026-12-21T06:08:55-05:00",
+  "added": 21,
+  "at": "2026-12-21T13:12:58-05:00",
   "back_38": "2026-11-15",
   "back_44": "2026-11-15",
   "back_52": "2026-11-15",
@@ -21,17 +21,17 @@
   "back_pos_73": 0,
   "error": null,
   "failed": 0,
-  "located": 8237,
-  "parsed": 0,
+  "located": 8235,
+  "parsed": 20,
   "pending": 0,
-  "total": 9004,
+  "total": 9003,
   "via": "curl"
  },
  "sweep": {
-  "at": "2026-12-20T09:52:48-05:00",
-  "changes": 0,
+  "at": "2026-12-21T13:12:15-05:00",
+  "changes": 23,
   "failures": 0,
-  "requests": 1209,
+  "requests": 1208,
   "seen": 50337
  }
 }

@@ -9000,4 +9000,5 @@
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-19","id":"44-2605290","lat":41.515794,"lng":-81.554941,"loc":"30,SEVERANCE CIR","n":"2605290","off":["ASSIST FIRE DEPARTMENT","DOA AND BODY FOUND"],"ok":1,"pdf":"pdfs/44/I2605290.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-19","id":"44-2605291","lat":41.525299,"lng":-81.534854,"loc":"1237,SYLVANIA RD","n":"2605291","off":["FOUND PERSON","MISSING PERSON"],"ok":1,"pdf":"pdfs/44/I2605291.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-19","id":"44-2605293","lat":41.497765,"lng":-81.562959,"loc":"3216,SILSBY RD","n":"2605293","off":["DAMAGE TO AUTO"],"ok":1,"pdf":"pdfs/44/I2605293.PDF","t":"Incident"}
+{"ag":38,"c":"BEACHWOOD","d":"2026-12-21","id":"38-26056443","lat":41.465277,"lng":-81.4971855,"loc":"CHAGRIN BLVD,RICHMOND","n":"26056443","off":["Traffic crash"],"ok":1,"pdf":"pdfs/38/26056443.PDF","t":"Accident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-21","id":"44-2605303","lat":41.507755,"lng":-81.588011,"loc":"2589,OVERLOOK RD","n":"2605303","off":["AUTOS TOWED"],"ok":1,"pdf":"pdfs/44/I2605303.PDF","t":"Incident"}

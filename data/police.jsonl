@@ -8882,6 +8882,7 @@
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-13","id":"38-26055424","lat":41.477187,"lng":-81.4987175,"loc":"SHAKER BLVD,RICHMOND","n":"26055424","off":["Traffic crash"],"ok":1,"pdf":"pdfs/38/26055424.PDF","t":"Accident"}
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-13","id":"38-26055440","lat":41.463147,"lng":-81.516331,"loc":"CHAGRIN BLVD,IR 271 SB EXIT","n":"26055440","off":["Traffic crash"],"ok":1,"pdf":"pdfs/38/26055440.PDF","t":"Accident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-13","id":"44-2605180","lat":41.51751,"lng":-81.562058,"loc":"3300,MAYFIELD RD","n":"2605180","off":["SUSPICIOUS VEHICLE","FAILURE TO APPEAR","ARREST THROUGH TELECOMMUNICATIONS"],"ok":1,"pdf":"pdfs/44/I2605180.PDF","t":"Incident"}
+{"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-13","id":"44-2605182","lat":41.507501,"lng":-81.592702,"loc":"2450,OVERLOOK RD","n":"2605182","off":["MOTOR VEHICLE ACCIDENT- PRIVATE PROPERTY"],"ok":1,"pdf":"pdfs/44/I2605182.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-13","id":"44-2605183","lat":41.528195,"lng":-81.548205,"loc":"1179,BRENTWOOD RD","n":"2605183","off":["THEFT/ FROM MAIL"],"ok":1,"pdf":"pdfs/44/I2605183.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-13","id":"44-2605184","lat":41.514273,"lng":-81.574165,"loc":"2953,MAYFIELD RD","n":"2605184","off":["SUSPICION"],"ok":1,"pdf":"pdfs/44/I2605184.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-13","id":"44-2605185","lat":41.505301,"lng":-81.548045,"loc":"3672,GROSVENOR RD","n":"2605185","off":["FOUND PROPERTY"],"ok":1,"pdf":"pdfs/44/I2605185.PDF","t":"Incident"}
@@ -9001,3 +9002,5 @@
 {"ag":38,"c":"BEACHWOOD","d":"2026-12-21","id":"38-26056494","lat":41.498358,"lng":-81.492102,"loc":"26500,CEDAR RD","n":"26056494","off":["THEFT-SHOPLIFTING"],"ok":1,"pdf":"pdfs/38/I26056494.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-21","id":"44-2605303","lat":41.507755,"lng":-81.588011,"loc":"2589,OVERLOOK RD","n":"2605303","off":["AUTOS TOWED"],"ok":1,"pdf":"pdfs/44/I2605303.PDF","t":"Incident"}
 {"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-21","id":"44-2605309","lat":41.516359,"lng":-81.575029,"loc":"14148,SUPERIOR RD","n":"2605309","off":["SUSPICION"],"ok":1,"pdf":"pdfs/44/I2605309.PDF","t":"Incident"}
+{"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-21","id":"44-2605310","lat":41.529219,"lng":-81.564565,"loc":"16352,GLYNN RD","n":"2605310","off":["AGGRAVATED ROBBERY"],"ok":1,"pdf":"pdfs/44/I2605310.PDF","t":"Incident"}
+{"ag":44,"c":"CLEVELAND HEIGHTS","d":"2026-12-22","id":"44-2605311","lat":41.514474500000006,"lng":-81.574272,"loc":"MAYFIELD RD,SUPERIOR RD","n":"2605311","off":["AUTOS TOWED","FAILURE TO APPEAR","TRAFFIC STOP (FREE TEXT)"],"ok":1,"pdf":"pdfs/44/I2605311.PDF","t":"Incident"}

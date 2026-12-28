@@ -7,8 +7,8 @@
   "remaining": 0
  },
  "police": {
-  "added": 1,
-  "at": "2026-12-27T14:59:02-05:00",
+  "added": 4,
+  "at": "2026-12-27T20:38:26-05:00",
   "back_38": "2026-11-15",
   "back_44": "2026-11-15",
   "back_52": "2026-11-15",
@@ -21,10 +21,10 @@
   "back_pos_73": 0,
   "error": null,
   "failed": 0,
-  "located": 8203,
-  "parsed": 1,
+  "located": 8206,
+  "parsed": 2,
   "pending": 0,
-  "total": 8974,
+  "total": 8978,
   "via": "curl"
  },
  "sweep": {
